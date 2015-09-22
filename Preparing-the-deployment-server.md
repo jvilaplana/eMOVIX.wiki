@@ -34,3 +34,19 @@ Edit ``conf/tomcat-users.xml`` file and paste inside ``<tomcat-users> </tomcat-u
     <!-- user admin can access manager and admin section both -->
     <role rolename="admin-gui" />
     <user username="admin" password="_SECRET_PASSWORD_" roles="manager-gui,admin-gui" />
+
+## Install MySQL Server
+
+    sudo rpm -Uvh http://dev.mysql.com/get/mysql-community-release-el7-5.noarch.rpm
+    sudo yum update
+    sudo yum install mysql-server
+    
+    sudo /sbin/service mysqld start
+    sudo /usr/bin/mysql_secure_installation
+
+    sudo chkconfig mysqld on
+
+## Disable SeLinux
+
+    sudo sestatus
+    sudo vim /etc/sysconfig/selinux
