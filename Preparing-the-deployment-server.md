@@ -1,7 +1,15 @@
-OS: CentOS
+## CentOS settings
+
+### Disable SeLinux
+
+    sudo sestatus
+    sudo vim /etc/sysconfig/selinux
+
+### Disable firewall
+
+    systemctl disable firewalld
 
 ## Install Oracle Java JRE
-
 
     cd ~
     wget --no-cookies --no-check-certificate --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com%2F; oraclelicense=accept-securebackup-cookie" \
@@ -45,11 +53,6 @@ Edit ``conf/tomcat-users.xml`` file and paste inside ``<tomcat-users> </tomcat-u
     sudo /usr/bin/mysql_secure_installation
 
     sudo chkconfig mysqld on
-
-## Disable SeLinux
-
-    sudo sestatus
-    sudo vim /etc/sysconfig/selinux
 
 ## Install MongoDB
 
