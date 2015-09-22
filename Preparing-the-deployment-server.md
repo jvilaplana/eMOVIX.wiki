@@ -1,0 +1,36 @@
+OS: CentOS
+
+## Install Oracle Java JRE
+
+
+    cd ~
+    wget --no-cookies --no-check-certificate --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com%2F; oraclelicense=accept-securebackup-cookie" \
+    "http://download.oracle.com/otn-pub/java/jdk/8u60-b27/jre-8u60-linux-x64.rpm"
+
+    sudo yum localinstall jre-8u60-linux-x64.rpm
+
+    sudo rm jre-8u60-linux-x64.rpm
+
+## Install Apache Tomcat 8
+
+    cd /opt
+    wget http://ftp.cixug.es/apache/tomcat/tomcat-8/v8.0.26/bin/apache-tomcat-8.0.26.tar.gz
+    tar xzf apache-tomcat-8.0.26.tar.gz
+
+    echo "export CATALINA_HOME=\"/opt/apache-tomcat-8.0.26\"" >> ~/.bashrc
+    source ~/.bashrc
+
+    cd /opt/apache-tomcat-8.0.26
+    ./bin/startup.sh
+
+### Setup user accounts
+
+Edit ``conf/tomcat-users.xml`` file and paste inside ``<tomcat-users> </tomcat-users>`` tags.
+
+    <!-- user manager can access only manager section -->
+    <role rolename="manager-gui" />
+    <user username="manager" password="_SECRET_PASSWORD_" roles="manager-gui" />
+
+    <!-- user admin can access manager and admin section both -->
+    <role rolename="admin-gui" />
+    <user username="admin" password="_SECRET_PASSWORD_" roles="manager-gui,admin-gui" />
