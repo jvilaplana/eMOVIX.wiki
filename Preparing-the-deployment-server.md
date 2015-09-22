@@ -50,3 +50,29 @@ Edit ``conf/tomcat-users.xml`` file and paste inside ``<tomcat-users> </tomcat-u
 
     sudo sestatus
     sudo vim /etc/sysconfig/selinux
+
+## Install MongoDB
+
+[Detailed instructions](https://docs.mongodb.org/v3.0/tutorial/install-mongodb-on-red-hat/)
+
+    sudo vim /etc/yum.repos.d/mongodb-org-2.6.repo
+
+Add this to the file:
+
+    [mongodb-org-2.6]
+    name=MongoDB 2.6 Repository
+    baseurl=http://downloads-distro.mongodb.org/repo/redhat/os/x86_64/
+    gpgcheck=0
+    enabled=1
+
+Then:
+
+    sudo yum update
+    sudo yum install -y mongodb-org
+    sudo service mongod start
+
+    # To check MongoDB logs
+    tail -f /var/log/mongodb/mongod.log
+
+    # To start MongoDB at system startup
+    sudo chkconfig mongod on
