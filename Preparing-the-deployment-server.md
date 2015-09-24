@@ -54,6 +54,15 @@ Edit ``conf/tomcat-users.xml`` file and paste inside ``<tomcat-users> </tomcat-u
 
     sudo chkconfig mysqld on
 
+### Create MySQL user and database
+
+    CREATE USER 'emovix'@'localhost' IDENTIFIED BY 'em0v1x';
+    GRANT ALL PRIVILEGES ON * . * TO 'emovix'@'localhost';
+    FLUSH PRIVILEGES;
+
+    mysql -h localhost -u emovix -p
+    CREATE DATABASE emovix;
+
 ## Install MongoDB
 
 [Detailed instructions](https://docs.mongodb.org/v3.0/tutorial/install-mongodb-on-red-hat/)
