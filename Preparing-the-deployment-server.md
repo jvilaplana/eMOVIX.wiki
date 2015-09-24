@@ -9,6 +9,18 @@
 
     systemctl disable firewalld
 
+### Install fail2ban
+
+Fail2ban prevents SSH brute-force attacks.
+
+    yum install epel-release
+    yum update
+    yum install fail2ban -y
+    # To configure the fail2ban properties:
+    cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
+    vim /etc/fail2ban/jail.local
+    systemctl restart fail2ban.service
+
 ## Install Oracle Java JRE
 
     cd ~
