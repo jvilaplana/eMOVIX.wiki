@@ -101,6 +101,15 @@ Then:
     # To start MongoDB at system startup
     sudo chkconfig mongod on
 
+### Install Mongo Express
+
+Mongo Express is a GUI for MongoDB.
+
+    sudo yum -y install python-pip
+    sudo yum install nodejs
+    sudo yum install npm
+    sudo yum install git
+
 # Python
 
 Remove Insecure Platform Warning:
