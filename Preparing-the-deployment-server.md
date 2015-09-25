@@ -103,7 +103,7 @@ Then:
 
 ### Install Mongo Express
 
-Mongo Express is a GUI for MongoDB.
+[Mongo Express](https://www.npmjs.com/package/mongo-express) is a GUI for MongoDB.
 
     sudo yum -y install python-pip
     sudo yum install nodejs
