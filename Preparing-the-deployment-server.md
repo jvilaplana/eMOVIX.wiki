@@ -100,3 +100,9 @@ Then:
 
     # To start MongoDB at system startup
     sudo chkconfig mongod on
+
+# Python
+
+Remove Insecure Platform Warning:
+
+    sudo pip install requests==2.5.3
