@@ -112,6 +112,7 @@ Then:
     sudo npm install -g forever
 
     npm install mongo-express
+    cd node_modules/mongo-express/
     forever start app.js
 
 # Python
