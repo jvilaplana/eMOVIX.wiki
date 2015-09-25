@@ -109,6 +109,10 @@ Then:
     sudo yum install nodejs
     sudo yum install npm
     sudo yum install git
+    sudo npm install -g forever
+
+    npm install mongo-express
+    forever start app.js
 
 # Python
 
