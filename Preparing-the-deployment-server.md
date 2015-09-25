@@ -101,6 +101,12 @@ Then:
     # To start MongoDB at system startup
     sudo chkconfig mongod on
 
+### Create unique index
+
+    mongo
+    use emovix
+    db.twitterStatus.createIndex( { "id": 1 }, { unique: true } )
+
 ### Install Mongo Express
 
 [Mongo Express](https://www.npmjs.com/package/mongo-express) is a GUI for MongoDB.
