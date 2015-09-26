@@ -126,3 +126,7 @@ Then:
 Remove Insecure Platform Warning:
 
     sudo pip install requests==2.5.3
+
+
+# Install Nginx
+
