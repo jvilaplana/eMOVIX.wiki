@@ -244,3 +244,8 @@ Add these lines at the end of the file:
     supervisor> status
 
 # Install Nginx
+
+    sudo yum install epel-release
+    sudo yum install nginx
+    sudo chkconfig nginx on
+    sudo service nginx start
