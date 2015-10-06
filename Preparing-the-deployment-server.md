@@ -129,7 +129,9 @@ Remove Insecure Platform Warning:
 
 # Install Supervisor
 
-    (Additional information)[https://rayed.com/wordpress/?p=1496]
+[Setting Up Python and Supervisor on CentOS](https://rayed.com/wordpress/?p=1496)
+
+[Monitoring Processes with Supervisord](https://serversforhackers.com/monitoring-processes-with-supervisord)
 
     sudo pip install supervisor
     echo_supervisord_conf > supervisord.conf
