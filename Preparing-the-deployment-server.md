@@ -233,4 +233,10 @@ Add these lines at the end of the file:
     autorestart=unexpected
     redirect_stderr=True
 
+    sudo supervisorctl
+    supervisor> reread
+    supervisor> add emovix_twitter_streaming
+    supervisor> add mongo_express
+    supervisor> status
+
 # Install Nginx
