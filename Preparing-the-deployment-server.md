@@ -129,6 +129,8 @@ Remove Insecure Platform Warning:
 
 # Install Supervisor
 
+    (Additional information)[https://rayed.com/wordpress/?p=1496]
+
     sudo pip install supervisor
     echo_supervisord_conf > supervisord.conf
     sudo mv supervisord.conf /etc/supervisord.conf
