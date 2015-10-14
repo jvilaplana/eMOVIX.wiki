@@ -11,6 +11,7 @@ yum groupinstall "Base"
 
     sudo sestatus
     sudo vim /etc/sysconfig/selinux
+    sudo reboot
 
 ### Disable firewall
 
