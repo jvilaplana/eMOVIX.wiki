@@ -1,5 +1,12 @@
 ## CentOS settings
 
+Based on CentOS minimal install.
+
+```
+yum update
+yum groupinstall "Base"
+```
+
 ### Disable SeLinux
 
     sudo sestatus
