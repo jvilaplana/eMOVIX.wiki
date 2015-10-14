@@ -3,8 +3,8 @@
 Based on CentOS minimal install.
 
 ```
-yum update
-yum groupinstall "Base"
+sudo yum update
+sudo yum groupinstall "Base"
 ```
 
 ### Disable SeLinux
@@ -15,19 +15,19 @@ yum groupinstall "Base"
 
 ### Disable firewall
 
-    systemctl disable firewalld
+    sudo systemctl disable firewalld
 
 ### Install fail2ban
 
 Fail2ban prevents SSH brute-force attacks.
 
-    yum install epel-release
-    yum update
-    yum install fail2ban -y
+    sudo yum install epel-release
+    sudo yum update
+    sudo yum install fail2ban -y
     # To configure the fail2ban properties:
-    cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
-    vim /etc/fail2ban/jail.local
-    systemctl restart fail2ban.service
+    sudo cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
+    sudo vim /etc/fail2ban/jail.local
+    sudo systemctl restart fail2ban.service
 
 ## Install Oracle Java JRE
 
