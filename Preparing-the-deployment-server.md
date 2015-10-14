@@ -86,14 +86,15 @@ Edit ``conf/tomcat-users.xml`` file and paste inside ``<tomcat-users> </tomcat-u
 ## Install MongoDB
 
 [Detailed instructions](https://docs.mongodb.org/v3.0/tutorial/install-mongodb-on-red-hat/)
+[Detailed instructions](http://docs.mongodb.org/master/tutorial/install-mongodb-on-red-hat/?_ga=1.250292613.2067576636.1438605551)
 
-    sudo vim /etc/yum.repos.d/mongodb-org-2.6.repo
+    sudo vim /etc/yum.repos.d/mongodb-org-3.0.repo
 
 Add this to the file:
 
-    [mongodb-org-2.6]
-    name=MongoDB 2.6 Repository
-    baseurl=http://downloads-distro.mongodb.org/repo/redhat/os/x86_64/
+    [mongodb-org-3.0]
+    name=MongoDB Repository
+    baseurl=https://repo.mongodb.org/yum/redhat/$releasever/mongodb-org/3.0/x86_64/
     gpgcheck=0
     enabled=1
 
