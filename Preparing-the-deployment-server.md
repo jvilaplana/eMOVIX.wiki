@@ -139,6 +139,16 @@ Remove Insecure Platform Warning:
 
     sudo pip install requests==2.5.3
 
+# Install eMOVIX applications
+
+    sudo yum -y install git
+    sudo mkdir /opt/emovix
+    sudo chown -R jordi:jordi /opt/emovix/
+    cd /opt/emovix
+    git clone https://github.com/eMOVIX/emovix-twitter-streaming.git
+    git clone https://github.com/eMOVIX/emovix-twitter-search.git
+    
+
 # Install Supervisor
 
 [Setting Up Python and Supervisor on CentOS](https://rayed.com/wordpress/?p=1496)
