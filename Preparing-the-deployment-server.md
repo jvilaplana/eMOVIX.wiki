@@ -148,6 +148,11 @@ Remove Insecure Platform Warning:
     git clone https://github.com/eMOVIX/emovix-twitter-streaming.git
     git clone https://github.com/eMOVIX/emovix-twitter-search.git
     
+Edit config.json files with your data:
+
+    vim /opt/emovix/emovix-twitter-streaming/config.json
+    vim /opt/emovix/emovix-twitter-search/config.json
+
 
 # Install Supervisor
 
