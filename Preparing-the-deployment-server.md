@@ -132,6 +132,9 @@ Then:
 
 # Python
 
+    sudo yum -y install python-pip
+    sudo yum install python-devel
+
 Remove Insecure Platform Warning:
 
     sudo pip install requests==2.5.3
